@@ -1,0 +1,26 @@
+# ==========================================
+# THÔNG SỐ CẢNH BÁO BUỒN NGỦ & MẤT TẬP TRUNG
+# ==========================================
+ear_threshold_low: 0.15      # Phải tụt dưới mức này mới báo nhắm
+ear_threshold_high: 0.22     # Phải mở to trên mức này mới báo mở lại
+iris_dist_threshold: 0.2   # Nếu mống mắt lộ lớn hơn mức này -> Đang nhìn xuống (không phải nhắm)
+pitch_dev_threshold: 20
+yaw_dev_threshold: 25
+gaze_dev_threshold: 0.15     # Đã tăng để bù trừ đường chéo Vector
+
+# ==========================================
+# THỜI GIAN KÍCH HOẠT BÁO ĐỘNG (GIÂY)
+# ==========================================
+eye_close_warn_sec: 2.0      
+eye_close_danger_sec: 5.0    
+head_distract_warn_sec: 4.0  
+gaze_distract_warn_sec: 4.0  
+max_driving_sec: 600.0       
+calibration_duration: 3.0    
+
+# ==========================================
+# CẤU HÌNH PHẦN CỨNG
+# ==========================================
+camera_index: 0
+buzzer_pin: 18
+button_pin: 27

@@ -1,0 +1,12 @@
+std_msgs/Header header
+uint8 sys_state
+float32 calib_progress
+uint8 alarm_level
+string reason
+float32 driving_seconds
+float32 eye_close_dur
+float32 head_dist_dur
+float32 gaze_dev_dur
+string pose_status
+string gaze_status
+float32 fps

@@ -1,0 +1,8 @@
+<launch>
+  <rosparam file="$(find package_dms)/config/dms_params.yaml" command="load"/>
+
+  <node name="vision_core_node" pkg="package_dms" type="vision_core_node.py" output="log" />
+  <node name="decision_node" pkg="package_dms" type="decision_node.py" output="log" />
+  <node name="hw_io_node" pkg="package_dms" type="hw_io_node.py" output="log" />
+  <node name="arduino_bridge_node" pkg="package_dms" type="arduino_bridge_node.py" output="screen" />
+  </launch>

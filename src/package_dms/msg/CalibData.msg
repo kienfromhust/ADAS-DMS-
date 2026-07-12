@@ -1,0 +1,8 @@
+Header header
+bool is_calibrated
+float32 baseline_pitch
+float32 baseline_yaw
+float32 baseline_gaze_left_h
+float32 baseline_gaze_left_v
+float32 baseline_gaze_right_h
+float32 baseline_gaze_right_v

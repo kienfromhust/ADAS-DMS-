@@ -1,0 +1,13 @@
+Header header
+bool face_detected
+float32 ear
+float32 raw_pitch
+float32 raw_yaw
+float32 roll
+float32 gaze_left_h
+float32 gaze_left_v
+float32 gaze_right_h
+float32 gaze_right_v
+float32 smile_ratio
+float32 iris_left
+float32 iris_right
